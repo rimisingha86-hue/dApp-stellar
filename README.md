@@ -11,7 +11,7 @@ A next-generation decentralized application built on the **Stellar Soroban Testn
 [![View on Stellar Expert](https://img.shields.io/badge/View_on-Stellar_Expert-141414?style=for-the-badge&logo=stellar&logoColor=white)](https://stellar.expert/explorer/testnet/contract/CDIHUNUIGGEQJ4B5SYQQN37K46T4Q4YLNQXHJEEBQQOMWGFKHOURCNW5)
 
 ![Contract Deployed](./contract-deployed.png)
-*(Note: If the image above does not render, ensure you upload the photo to the repository as `contract-deployed.png`)*
+<img width="1048" height="609" alt="image" src="https://github.com/user-attachments/assets/8ee8a82a-5177-416b-b4c6-be68038918d8" />
 
 ---
 
