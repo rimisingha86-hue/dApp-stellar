@@ -15,6 +15,10 @@ A next-generation decentralized application built on the **Stellar Soroban Testn
 
 ---
 
+
+<img width="1909" height="950" alt="image" src="https://github.com/user-attachments/assets/866f384b-3bc9-4e5f-a3a6-dbfcceae80aa" />
+
+
 ## ✨ Features
 - **Minting**: Create unique NFTs directly on the Soroban network.
 - **Fractionalization**: Divide your NFT into easily tradable shares.
